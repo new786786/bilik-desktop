@@ -1,0 +1,53 @@
+{
+  "name": "bilik-audiobook",
+  "version": "0.1.1",
+  "description": "BilikFM desktop media client",
+  "main": "./out/main/index.js",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "start": "electron-vite preview",
+    "build": "npm run typecheck && electron-vite build",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json --composite false",
+    "typecheck:web": "vue-tsc --noEmit -p tsconfig.web.json --composite false",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "build:win": "npm run build && electron-builder --win",
+    "build:mac": "npm run build && electron-builder --mac",
+    "build:linux": "npm run build && electron-builder --linux",
+    "test:api": "node --test tests/tv-api.test.mjs"
+  },
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.2",
+    "@electron-toolkit/utils": "^4.0.0",
+    "howler": "^2.2.4",
+    "pinia": "^3.0.4",
+    "qrcode": "^1.5.4",
+    "video.js": "^8.23.8",
+    "vue": "^3.5.38",
+    "vue-router": "^5.1.0"
+  },
+  "devDependencies": {
+    "@electron-toolkit/tsconfig": "^2.0.0",
+    "@types/howler": "^2.2.13",
+    "@types/node": "^26.0.0",
+    "@types/qrcode": "^1.5.6",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "electron": "^42.4.1",
+    "electron-builder": "^26.15.3",
+    "electron-vite": "^5.0.0",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.3.5"
+  },
+  "build": {
+    "appId": "com.bilik.audiobook",
+    "productName": "BilikFM",
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "new786786",
+        "repo": "bilik-desktop"
+      }
+    ]
+  }
+}

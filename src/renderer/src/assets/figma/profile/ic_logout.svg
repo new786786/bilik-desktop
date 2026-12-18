@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon / outlined / directions / log / log out">
+<path id="Vector" d="M9 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H9" stroke="var(--stroke-0, #FF4D4F)" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+<g id="Vector_2">
+<mask id="path-2-inside-1_0_24" fill="white">
+<path d="M15 17L20 12L15 7"/>
+</mask>
+<path d="M13.5858 15.5858L12.1716 17L15 19.8284L16.4142 18.4142L15 17L13.5858 15.5858ZM20 12L21.4142 13.4142C22.1953 12.6332 22.1953 11.3668 21.4142 10.5858L20 12ZM16.4142 5.58579L15 4.17157L12.1716 7L13.5858 8.41421L15 7L16.4142 5.58579ZM15 17L16.4142 18.4142L21.4142 13.4142L20 12L18.5858 10.5858L13.5858 15.5858L15 17ZM20 12L21.4142 10.5858L16.4142 5.58579L15 7L13.5858 8.41421L18.5858 13.4142L20 12Z" fill="var(--stroke-0, #FF4D4F)" mask="url(#path-2-inside-1_0_24)"/>
+</g>
+<path id="Vector_3" d="M17 12L9 12" stroke="var(--stroke-0, #FF4D4F)" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+</g>
+</svg>

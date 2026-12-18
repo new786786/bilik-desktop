@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 77.6814 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Vector" d="M39.1087 90H16.8173C15.4554 90 14.2429 89.4377 13.3818 88.5502C12.3714 87.5134 11.8266 86.0285 12.0639 84.4557V65.4154H0V32.9318C0 23.0382 4.3581 14.1726 11.2555 8.13629C17.0458 3.07527 24.6285 0 32.9318 0H44.732C54.5202 0 63.3154 4.27023 69.3517 11.0534C74.527 16.8701 77.6814 24.5407 77.6814 32.9405V51.4361C77.6814 61.6021 73.745 70.8542 67.3133 77.7429C60.2753 85.2817 50.2411 90 39.1174 90H39.1087Z" fill="url(#paint0_linear_0_76)"/>
+<g id="Group_2">
+<path id="Vector_2" d="M57.3231 41.1559V48.0533C57.3231 58.0698 49.178 66.2149 39.1614 66.2149H38.4936C28.477 66.2149 20.3319 58.0698 20.3319 48.0533V41.1559" stroke="var(--stroke-0, black)" stroke-width="1.19772" stroke-miterlimit="10"/>
+<path id="Vector_3" d="M39.1699 16.6414H38.4934C31.8938 16.6414 26.5438 21.9915 26.5438 28.5911V48.0619C26.5438 54.6615 31.8938 60.0116 38.4934 60.0116H39.1699C45.7695 60.0116 51.1196 54.6615 51.1196 48.0619V28.5911C51.1196 21.9915 45.7695 16.6414 39.1699 16.6414Z" stroke="var(--stroke-0, black)" stroke-width="1.19772" stroke-miterlimit="10"/>
+<path id="Vector_4" d="M32.3341 34.1881H45.3293" stroke="var(--stroke-0, black)" stroke-width="1.19772" stroke-miterlimit="10"/>
+<path id="Vector_5" d="M32.3341 43.4315H45.3293" stroke="var(--stroke-0, black)" stroke-width="1.19772" stroke-miterlimit="10"/>
+<path id="Vector_6" d="M38.8275 73.3583V66.2149" stroke="var(--stroke-0, black)" stroke-width="1.19772" stroke-miterlimit="10"/>
+<path id="Vector_7" d="M51.1196 73.3584H26.5438" stroke="var(--stroke-0, black)" stroke-width="1.19772" stroke-miterlimit="10"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_76" x1="3.6764" y1="9.61006e-07" x2="75.4606" y2="88.8236" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

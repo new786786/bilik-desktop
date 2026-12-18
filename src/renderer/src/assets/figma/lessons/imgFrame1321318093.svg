@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1321318088">
+<path id="Vector" d="M55.1048 100H32.8157C31.4539 100 30.2415 99.4377 29.3805 98.5504C28.3702 97.5137 27.8254 96.0289 28.0627 94.4563V75.4178H16V42.9373C16 33.0447 20.3577 24.18 27.2544 18.1443C33.0441 13.075 40.6349 10 48.9373 10H60.7364C70.5236 10 79.318 14.2698 85.3538 21.0523C90.5285 26.8684 93.6825 34.5383 93.6825 42.9373V61.4311C93.6825 71.5961 89.7466 80.8473 83.3155 87.7353C76.2782 95.2733 66.245 99.9912 55.1224 99.9912L55.1048 100Z" fill="url(#paint0_linear_0_51)"/>
+<g id="Group 1000003446">
+<path id="Vector_2" d="M68.0391 40.3243H70.0936C72.2731 40.3243 74.3634 41.1902 75.9045 42.7313C77.4457 44.2725 78.3115 46.3628 78.3115 48.5423C78.3115 50.7218 77.4457 52.8121 75.9045 54.3533C74.3634 55.8945 72.2731 56.7603 70.0936 56.7603H68.0391" stroke="var(--stroke-0, black)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M35.1665 40.3243H68.0384V58.8148C68.0384 60.9943 67.1725 63.0846 65.6314 64.6257C64.0902 66.1669 61.9999 67.0327 59.8204 67.0327H43.3845C41.2049 67.0327 39.1147 66.1669 37.5735 64.6257C36.0323 63.0846 35.1665 60.9943 35.1665 58.8148V40.3243Z" stroke="var(--stroke-0, black)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_4" d="M43.3849 25.9429V32.1063" stroke="var(--stroke-0, black)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_5" d="M51.6023 25.9429V32.1063" stroke="var(--stroke-0, black)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_6" d="M59.8207 25.9429V32.1063" stroke="var(--stroke-0, black)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_51" x1="19.6765" y1="10" x2="91.4605" y2="98.8246" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

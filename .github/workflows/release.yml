@@ -1,0 +1,49 @@
+name: Desktop release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --registry=https://registry.npmjs.org
+      - name: Build application
+        run: if test -d src; then npm run build; else test -f out/main/index.js; fi
+      - name: Package universal application
+        run: npx electron-builder --config electron-builder.yml --mac dir --universal --publish never
+      - name: Sign, package and verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          app=dist/mac-universal/BilikFM.app
+          codesign --force --deep --sign - "$app"
+          codesign --verify --deep --strict "$app"
+          lipo -verify_arch arm64 x86_64 "$app/Contents/MacOS/BilikFM"
+          mkdir -p "$RUNNER_TEMP/disk"
+          ditto "$app" "$RUNNER_TEMP/disk/BilikFM.app"
+          ln -s /Applications "$RUNNER_TEMP/disk/Applications"
+          image="dist/BilikFM-${GITHUB_REF_NAME}-universal.dmg"
+          hdiutil create -volname BilikFM -srcfolder "$RUNNER_TEMP/disk" -format UDZO "$image"
+          hdiutil verify "$image"
+          mkdir -p "$RUNNER_TEMP/install-test"
+          ditto "$app" "$RUNNER_TEMP/install-test/BilikFM.app"
+          /bin/sh resources/install-mac-update.sh "$image" "$RUNNER_TEMP/install-test/BilikFM.app"
+          "$RUNNER_TEMP/install-test/BilikFM.app/Contents/MacOS/BilikFM" --user-data-dir="$RUNNER_TEMP/profile" --remote-debugging-port=9471 >"$RUNNER_TEMP/launch.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for attempt in {1..30}; do
+            if curl -fsS http://localhost:9471/json/list | grep -q 'renderer/index.html'; then exit 0; fi
+            sleep 2
+          done
+          cat "$RUNNER_TEMP/launch.log"; exit 1
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.dmg
+          fail_on_unmatched_files: true

@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 2741.82 1789.05" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Rectangle 3836" filter="url(#filter0_f_0_14)">
+<path d="M200 366.238L766.795 200L1342.97 574.927L2541.82 846.299L1435.31 1589.05H200V366.238Z" fill="var(--fill-0, #FD7F00)"/>
+</g>
+<defs>
+<filter id="filter0_f_0_14" x="0" y="0" width="2741.82" height="1789.05" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="100" result="effect1_foregroundBlur_0_14"/>
+</filter>
+</defs>
+</svg>

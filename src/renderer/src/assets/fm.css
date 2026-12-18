@@ -1,0 +1,64 @@
+/* BilikFM 页面外壳 + 共享布局工具类(1:1 对标 Figma:1920 画布 / 1840 内容 / RTL)。 */
+.ui01 {
+  position: relative;
+  width: 1920px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 40px 40px 0;
+  background: linear-gradient(180deg, #ffffff 0%, #f5f7fa 40%);
+  font-family: 'UKIJ Tor', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #000;
+}
+
+.fm-main {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+  margin-top: 40px;
+  padding-bottom: 90px;
+}
+
+.fm-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+}
+
+.fm-row {
+  display: flex;
+  gap: 25px;
+  width: 100%;
+}
+
+.fm-people {
+  display: flex;
+  gap: 25px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.fm-people__right {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.fm-end {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+.fm-end__text {
+  font-size: 30px;
+  color: #bdbdbd;
+}
+.fm-end__icon {
+  width: 51px;
+  height: 51px;
+}
