@@ -25,7 +25,7 @@ jobs:
           app=dist/mac-universal/BilikFM.app
           codesign --force --deep --sign - "$app"
           codesign --verify --deep --strict "$app"
-          lipo -verify_arch arm64 x86_64 "$app/Contents/MacOS/BilikFM"
+          lipo "$app/Contents/MacOS/BilikFM" -verify_arch arm64 x86_64
           mkdir -p "$RUNNER_TEMP/disk"
           ditto "$app" "$RUNNER_TEMP/disk/BilikFM.app"
           ln -s /Applications "$RUNNER_TEMP/disk/Applications"
